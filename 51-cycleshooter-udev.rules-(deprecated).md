@@ -1,0 +1,7 @@
+# 51-cycleshooter-udev.rules
+
+    # bicycle rule
+    SUBSYSTEM=="usb", DRIVER=="usbserial", ATTR{idVendor}=="0x067b", ATTR{idProduct}=="0x2303", MODE="0666"
+
+    # polar rule
+    SUBSYSTEM=="usb", DRIVER=="usbserial", ATTR{idVendor}=="0x0403", ATTR{idProduct}=="0x6001", MODE="0666"
